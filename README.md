@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Surabhi
 
-I'm a 3rd-year Chemical Engineering student at IIT Delhi with a strong interest in data, machine learning, and AI.
+I'm a 3rd-year student at IIT Delhi with a strong interest in data, machine learning, and AI.
 
 I enjoy working with data to uncover patterns, build models, and extract meaningful insights. I'm particularly interested in applying AI to solve real-world problems and exploring areas like generative AI and agentic systems.
 
@@ -12,13 +12,13 @@ Currently, I'm focused on building projects that combine engineering with data-d
 
 ```python
 me = {
-    "education": "BTech Chemical Engineering, IIT Delhi",
+    "education": "BTech, IIT Delhi",
     
     "languages": ["Python", "C++", "Java", "SQL", "HTML", "CSS"],
     
     "libraries_frameworks": [
         "NumPy", "Pandas", "Matplotlib", "Seaborn",
-        "Flask", "Folium", "Plotly", "GeoPandas"
+        "Flask","FastAPI", "Folium", "Plotly", "GeoPandas"
     ],
     
     "tools": [
